@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xpmahmouednas-hash.github.io/shaimaa-rizk/sitemap.xml
