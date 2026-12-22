@@ -31,15 +31,18 @@ on conflict (user_id) do update set role = 'owner';
 
 ## Features
 
-- Responsive public profile with cover, profile image, biography, and social links.
-- Supabase Auth admin sign-in.
-- Edit profile and social accounts.
-- Upload profile and cover images (JPG, PNG, WebP, up to 5 MB).
-- Row Level Security protects admin writes.
+- Responsive Arabic-first public profile with English language switching.
+- Rose-pink and gold visual identity, dark/light themes, and reduced-motion support.
+- Supabase Auth admin sign-in with one-time first-owner claim.
+- Edit profile, upload and crop avatar (1:1) and cover (16:9), with save progress feedback.
+- Add, edit, hide, delete, and reorder social profile links.
+- Publish/unpublish the public profile from the admin dashboard.
+- Custom 404 page, sitemap.xml, and robots.txt.
+- Row Level Security protects admin writes and public reads respect profile/social visibility.
 
 ## Privacy
 
-Profile and cover images uploaded to `site-public` are public because they appear on the public website. Do not upload sensitive or private photos there. The existing `site-media` bucket remains private. Never publish a Supabase service-role key or administrator password in this repository.
+Profile and cover images uploaded to `site-public` are public because they appear on the public website. Do not upload sensitive or private photos there. The public profile can be unpublished from the admin dashboard; when unpublished, the public profile and social links are no longer returned by the public database policies. The existing `site-media` bucket remains private. Never publish a Supabase service-role key or administrator password in this repository. No browser-based website can reliably prevent screenshots, screen recording, or photography of a screen; avoid publishing content that must remain confidential.
 
 ## Stack
 
